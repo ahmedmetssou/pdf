@@ -17,7 +17,7 @@
     "network": "admob",
 
     "config": {
-      "interstitial_after_actions": 4,
+      "interstitial_after_actions": 1,
       "app_open_cooldown_seconds": 60
     },
 
