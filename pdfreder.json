@@ -1,0 +1,39 @@
+{
+  "version": 4,
+
+  "app_update": {
+    "enabled": true,
+    "force_update": true,
+    "min_supported_version_code": 6,
+    "latest_version_code": 6,
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.pdfex.expert",
+    "title": "Update required",
+    "message": "A new version of PDF Reader is required to continue.",
+    "button_text": "Update now"
+  },
+
+  "ads": {
+    "enabled": true,
+    "network": "admob",
+
+    "config": {
+      "interstitial_after_actions": 4,
+      "app_open_cooldown_seconds": 60
+    },
+
+    "admob": {
+      "banner": "ca-app-pub-3940256099942544/6300978111",
+      "interstitial": "ca-app-pub-3940256099942544/1033173712",
+      "app_open": "ca-app-pub-3940256099942544/9257395921"
+    },
+
+    "placements": {
+      "home_banner": true,
+      "tools_banner": true,
+      "files_banner": true,
+      "settings_banner": false,
+      "interstitial": true,
+      "app_open": true
+    }
+  }
+}
