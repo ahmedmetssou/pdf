@@ -22,9 +22,9 @@
     },
 
     "admob": {
-      "banner": "ca-app-pub-394025609994/6300978111",
-      "interstitial": "ca-app-pub-3256099942544/1033173712",
-      "app_open": "ca-app-pub-3940299942544/9257395921"
+            "banner": "ca-app-pub-8503077008017920/3119830696",
+      "interstitial": "ca-app-pub-8503077008017920/5036768789",
+          "app_open": "ca-app-pub-8503077008017920/1233255145"
     },
 
     "placements": {
