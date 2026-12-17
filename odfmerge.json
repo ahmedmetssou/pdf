@@ -17,14 +17,14 @@
     "network": "admob",
 
     "config": {
-      "interstitial_after_actions": 4,
+      "interstitial_after_actions": 1,
       "app_open_cooldown_seconds": 60
     },
 
     "admob": {
-      "banner": "ca-app-pub-3940256099942544/6300978111",
-      "interstitial": "ca-app-pub-3940256099942544/1033173712",
-      "app_open": "ca-app-pub-3940256099942544/9257395921"
+      "banner": "ca-app-pub-8503077008017920/4921171953",
+      "interstitial": "ca-app-pub-8503077008017920/1194871903",
+      "app_open": "ca-app-pub-8503077008017920/9730324701"
     },
 
     "placements": {
