@@ -23,7 +23,7 @@
     },
 
     "placements": {
-      "home_banner": true,
+      "home_banner": false,
       "scanner_banner": true,
       "generator_banner": true,
       "history_banner": true,
